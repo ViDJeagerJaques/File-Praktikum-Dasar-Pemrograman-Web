@@ -46,7 +46,7 @@ INSERT INTO `1categories` (`id`, `kode_kategori`, `nama_kategori`, `kategori_ind
 
 -- --------------------------------------------------------
 
---
+ --
 -- Table structure for table `2products`
 --
 
